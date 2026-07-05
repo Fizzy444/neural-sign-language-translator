@@ -9,7 +9,11 @@ __pycache__/
 *$py.class
 *.so
 
+# Large Raw Data & Archives
 data/camera_dataset/
+*.zip
+*.tar.gz
+*.rar
 
 # OS & Editor Files
 .DS_Store
