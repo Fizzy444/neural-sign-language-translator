@@ -6,6 +6,7 @@
 [![Flask](https://img.shields.io/badge/Flask-Backend-000000?style=flat&logo=flask&logoColor=white)](https://flask.palletprojects.com/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-Frontend-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/fizzy2005/asl-alphabet-real-time-webcam-and-landmark-dataset/data)
 
 **SignaText AI** is a full-stack, real-time sign language recognition system designed to translate webcam hand gestures into fluid text. Powered by Google's **MediaPipe Hand Landmarker** and a custom **TensorFlow/Keras** neural network, the application captures 3D hand spatial coordinates, normalizes scale and rotation, predicts symbols with high confidence, and constructs coherent sentences on a responsive **React + Vite** frontend.
 
@@ -74,8 +75,8 @@ graph TD
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/sign-to-text-realtime.git
-   cd sign-to-text-realtime
+   git clone https://github.com/Fizzy444/neural-sign-language-translator.git
+   cd neural-sign-language-translator
    ```
 
 2. **Create and activate a Python virtual environment:**
@@ -117,6 +118,13 @@ graph TD
    npm run dev
    ```
    > Open your browser to the URL displayed in the terminal (typically `http://localhost:5173`).
+
+---
+
+## 📊 Dataset
+
+The complete raw image dataset (~13,000+ real-time webcam ASL alphabet captures) is publicly available on Kaggle:
+- **Download on Kaggle:** [ASL Alphabet Real-Time Webcam & Landmark Dataset](https://www.kaggle.com/datasets/fizzy2005/asl-alphabet-real-time-webcam-and-landmark-dataset/data)
 
 ---
 
