@@ -123,8 +123,11 @@ graph TD
 
 ## 📊 Dataset
 
-The complete raw image dataset (~13,000+ real-time webcam ASL alphabet captures) is publicly available on Kaggle:
-- **Download on Kaggle:** [ASL Alphabet Real-Time Webcam & Landmark Dataset](https://www.kaggle.com/datasets/fizzy2005/asl-alphabet-real-time-webcam-and-landmark-dataset/data)
+The complete raw image dataset (~13,000+ real-time webcam ASL alphabet captures) was **created, curated, and published by the author of this repository** specifically for training robust real-time gesture recognition models:
+
+- 👤 **Created by:** [Fizzy (@Fizzy444)](https://github.com/Fizzy444)
+- 📥 **Download on Kaggle:** [ASL Alphabet Real-Time Webcam & Landmark Dataset](https://www.kaggle.com/datasets/fizzy2005/asl-alphabet-real-time-webcam-and-landmark-dataset/data)
+- 📝 **Details:** Includes 26 classes (A–Z) with ~500 images per class captured under everyday natural indoor lighting conditions.
 
 ---
 
@@ -152,6 +155,14 @@ If you wish to train the model on new sign language gestures or expand the vocab
 - **Deep Learning & ML:** [TensorFlow 2 / Keras](https://www.tensorflow.org/), [Scikit-Learn](https://scikit-learn.org/), [NumPy](https://numpy.org/), [Pandas](https://pandas.pydata.org/)
 - **Backend API:** [Flask](https://flask.palletprojects.com/), [Flask-CORS](https://flask-cors.readthedocs.io/)
 - **Frontend UI:** [React 19](https://react.dev/), [Vite](https://vitejs.dev/)
+
+---
+
+## 👨‍💻 Author & Creator
+
+**Fizzy (@Fizzy444)** — *Creator of SignaText AI and the accompanying Kaggle ASL Webcam Dataset.*
+- **GitHub:** [@Fizzy444](https://github.com/Fizzy444)
+- **Kaggle:** [fizzy2005](https://www.kaggle.com/fizzy2005)
 
 ---
 
