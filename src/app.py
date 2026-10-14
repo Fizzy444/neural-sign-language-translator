@@ -62,6 +62,11 @@ def extract_landmarks(frame):
         for point in lm_list
         for coord in [point.x - wrist.x, point.y - wrist.y, point.z - wrist.z]
     ], dtype=np.float32)
+    points = row.reshape(21, 3)
+    scale = np.max(np.linalg.norm(points[1:], axis=1))
+    if scale < 1e-6:
+        scale = 1.0
+    row = row / scale
     return row, lm_list
 
 def draw_landmarks(frame, lm_list):
